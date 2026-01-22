@@ -1,0 +1,112 @@
+[
+    {
+        "patient_id": "P001",
+        "name": "Rajesh Kumar",
+        "city": "Bangalore",
+        "gender": "Male",
+        "height_cm": 175,
+        "weight_kg": 92,
+        "bmi": 30.0,
+        "verdict": "Obese"
+    },
+    {
+        "patient_id": "P002",
+        "name": "Priya Sharma",
+        "city": "Mumbai",
+        "gender": "Female",
+        "height_cm": 162,
+        "weight_kg": 58,
+        "bmi": 22.1,
+        "verdict": "Normal"
+    },
+    {
+        "patient_id": "P003",
+        "name": "Amit Patel",
+        "city": "Delhi",
+        "gender": "Male",
+        "height_cm": 180,
+        "weight_kg": 105,
+        "bmi": 32.4,
+        "verdict": "Obese"
+    },
+    {
+        "patient_id": "P004",
+        "name": "Sneha Reddy",
+        "city": "Hyderabad",
+        "gender": "Female",
+        "height_cm": 158,
+        "weight_kg": 45,
+        "bmi": 18.0,
+        "verdict": "Underweight"
+    },
+    {
+        "patient_id": "P005",
+        "name": "Vikram Singh",
+        "city": "Pune",
+        "gender": "Male",
+        "height_cm": 170,
+        "weight_kg": 78,
+        "bmi": 27.0,
+        "verdict": "Overweight"
+    },
+    {
+        "patient_id": "P006",
+        "name": "Ananya Iyer",
+        "city": "Chennai",
+        "gender": "Female",
+        "height_cm": 165,
+        "weight_kg": 71,
+        "bmi": 26.1,
+        "verdict": "Overweight"
+    },
+    {
+        "patient_id": "P007",
+        "name": "Arjun Mehta",
+        "city": "Kolkata",
+        "gender": "Male",
+        "height_cm": 168,
+        "weight_kg": 55,
+        "bmi": 19.5,
+        "verdict": "Normal"
+    },
+    {
+        "patient_id": "P008",
+        "name": "Kavya Nair",
+        "city": "Kochi",
+        "gender": "Female",
+        "height_cm": 160,
+        "weight_kg": 85,
+        "bmi": 33.2,
+        "verdict": "Obese"
+    },
+    {
+        "patient_id": "P009",
+        "name": "Rohan Desai",
+        "city": "Ahmedabad",
+        "gender": "Male",
+        "height_cm": 182,
+        "weight_kg": 68,
+        "bmi": 20.5,
+        "verdict": "Normal"
+    },
+    {
+        "patient_id": "P010",
+        "name": "Deepika Rao",
+        "city": "Mandya",
+        "gender": "Female",
+        "height_cm": 155,
+        "weight_kg": 42,
+        "bmi": 17.5,
+        "verdict": "Underweight"
+    },
+    {
+        "patient_id": "P023",
+        "name": "John Doe",
+        "age": 30,
+        "email": null,
+        "weight_kg": 70.0,
+        "height_cm": 175.0,
+        "bmi": 22.86,
+        "verdict": "Normal weight"
+    }
+]
