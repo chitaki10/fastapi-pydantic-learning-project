@@ -1,4 +1,4 @@
-<img width="881" height="762" alt="image" src="https://github.com/user-attachments/assets/041517b8-29c3-4634-9067-990650f14851" /># 🏥 Patient Management System (FastAPI Learning Project)
+# 🏥 Patient Management System (FastAPI Learning Project)
 
 A simple **full-stack Patient Management System** built while **learning FastAPI and Pydantic**.  
 This project focuses on understanding **REST APIs, data validation, CRUD operations**, and how to connect a backend with a lightweight frontend.
