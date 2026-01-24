@@ -40,7 +40,8 @@ This project focuses on understanding **REST APIs, data validation, CRUD operati
 
 
 ### 📋 View Patients
-<img width="881" height="762" alt="image" src="https://github.com/user-attachments/assets/446dff6f-e50f-440b-97a8-b0e1ef686bd6" />
+<img width="918" height="840" alt="image" src="https://github.com/user-attachments/assets/4798a922-9862-4f92-8413-3263f32af2cf" />
+
 
 
 ### ✏️ Update Patient
