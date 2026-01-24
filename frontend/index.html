@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Patient Management System</title>
+  <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+
+  <h1>🏥 Patient Management System</h1>
+
+  <!-- TOGGLE BUTTONS -->
+  <div class="toggle-bar">
+    <button onclick="toggleSection('create')">➕ Create</button>
+    <button onclick="toggleSection('view')">📋 View</button>
+    <button onclick="toggleSection('update')">✏️ Update</button>
+    <button onclick="toggleSection('delete')">🗑️ Delete</button>
+  </div>
+
+  <!-- CREATE -->
+  <section id="create" class="card">
+    <h2>Create Patient</h2>
+    <input id="c_id" placeholder="Patient ID">
+    <input id="c_name" placeholder="Name">
+    <input id="c_age" type="number" placeholder="Age">
+    <input id="c_email" placeholder="Email">
+    <input id="c_height" type="number" placeholder="Height (cm)">
+    <input id="c_weight" type="number" placeholder="Weight (kg)">
+    <button class="create" onclick="createPatient()">Create</button>
+  </section>
+
+  <!-- VIEW -->
+  <section id="view" class="card hidden">
+    <h2>All Patients</h2>
+    <button class="view" onclick="loadPatients()">Refresh</button>
+    <pre id="output"></pre>
+  </section>
+
+  <!-- UPDATE -->
+  <section id="update" class="card hidden">
+    <h2>Update Patient</h2>
+    <input id="u_id" placeholder="Patient ID">
+    <input id="u_name" placeholder="Name (optional)">
+    <input id="u_age" type="number" placeholder="Age (optional)">
+    <input id="u_height" type="number" placeholder="Height (cm)">
+    <input id="u_weight" type="number" placeholder="Weight (kg)">
+    <button class="update" onclick="updatePatient()">Update</button>
+  </section>
+
+  <!-- DELETE -->
+  <section id="delete" class="card hidden">
+    <h2>Delete Patient</h2>
+    <input id="d_id" placeholder="Patient ID">
+    <button class="delete" onclick="deletePatient()">Delete</button>
+  </section>
+
+  <script src="/frontend/script.js"></script>
+</body>
+</html>

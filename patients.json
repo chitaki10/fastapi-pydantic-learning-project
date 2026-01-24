@@ -1,15 +1,5 @@
 [
     {
-        "patient_id": "P001",
-        "name": "Rajesh Kumar",
-        "city": "Bangalore",
-        "gender": "Male",
-        "height_cm": 175,
-        "weight_kg": 92,
-        "bmi": 30.0,
-        "verdict": "Obese"
-    },
-    {
         "patient_id": "P002",
         "name": "Priya Sharma",
         "city": "Mumbai",
@@ -100,13 +90,13 @@
         "verdict": "Underweight"
     },
     {
-        "patient_id": "P023",
-        "name": "John Doe",
-        "age": 30,
-        "email": null,
-        "weight_kg": 70.0,
+        "patient_id": "P011",
+        "name": "Charan N",
+        "age": 19,
+        "email": "chitakin876@gmail.com",
+        "weight_kg": 50.0,
         "height_cm": 175.0,
-        "bmi": 22.86,
-        "verdict": "Normal weight"
+        "bmi": 16.33,
+        "verdict": "Underweight"
     }
 ]
