@@ -3,7 +3,7 @@
 A simple **full-stack Patient Management System** built while **learning FastAPI and Pydantic**.  
 This project focuses on understanding **REST APIs, data validation, CRUD operations**, and how to connect a backend with a lightweight frontend.
 
-> ⚠️ This is a **learning project**, not a production system.
+>This is a **learning project**, not a production system.
 
 ---
 
